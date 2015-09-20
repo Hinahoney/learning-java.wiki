@@ -23,8 +23,8 @@
         It is created many time as you required.
 # Primitive data types.
         Primitive data types are predefined types of data, which are supported by the programming language. For example:
-      ###integer (12, 5, 99).
-      ###Float and double(45.99,5.2,76.3).
+###integer (12, 5, 99).
+###Float and double(45.99,5.2,76.3).
       ###Character 'c', 'h'.
       ###String "  learning Java".
       ###Boolean true/false.
