@@ -9,4 +9,18 @@
        Class is mechanism of binding data members and associated  methods in a single unit.
 ## existence.
         It is logical existence.
- 
+## Memory allocation.
+        Memory space are not allocated.
+## Declaration/Definiti.
+        Definition is created once.
+## Object.
+        Instance of class or variable of class.
+## Existence.
+        It is physical existance.
+## Memory allocation.
+        Memory space is allocated when it is created.
+## Declaration/Definition.
+        It is created many time as you required.
+# Primitive data types.
+        Primitive data types are predefined types of data, which are supported by the programming language. For example:
+### integer,### character,### float,and ###  string are primitive data types.
