@@ -23,4 +23,13 @@
         It is created many time as you required.
 # Primitive data types.
         Primitive data types are predefined types of data, which are supported by the programming language. For example:
-### integer,### character,### float,and ###  string are primitive data types.
+      ### integer (12, 5, 99).
+      ### Float and double(45.99,5.2,76.3).
+      ### Character 'c', 'h'.
+      ### String "  learning Java".
+      ### Boolean true/false.
+# Non-primitive data types.
+Non-primitive data types are not define by the programming language, but are instead created by the programmers.They are some time called " reference variables",or "object reference".Since they reference a memory location which stores the data. In the JAVA programming language non-primitive data types are simply called "Objects".
+###Examples of non- primitive data types are:
+Array, Structure, Union, linked-list, Queue, Stacks.
+ 
